@@ -1,0 +1,74 @@
+[
+    {
+        "id": 101,
+        "name": "Gaurav",
+        "course": "Python",
+        "marks": 92
+    },
+    {
+        "id": 102,
+        "name": "Rahul",
+        "course": "JAVA",
+        "marks": 60
+    },
+    {
+        "id": 103,
+        "name": "Avinash",
+        "course": "JavaScript",
+        "marks": 74
+    },
+    {
+        "id": 104,
+        "name": "Akash",
+        "course": "C#",
+        "marks": 82
+    },
+    {
+        "id": 105,
+        "name": "Ravi",
+        "course": "React JS",
+        "marks": 75
+    },
+    {
+        "id": 106,
+        "name": "gaurav",
+        "course": "SQL",
+        "marks": 66
+    },
+    {
+        "id": 107,
+        "name": "Raj",
+        "course": "Full stack",
+        "marks": 70
+    },
+    {
+        "id": 108,
+        "name": "Samm",
+        "course": "C++",
+        "marks": 87
+    },
+    {
+        "id": 109,
+        "name": "Ram",
+        "course": "Web Dev",
+        "marks": 77
+    },
+    {
+        "id": 110,
+        "name": "Jit",
+        "course": "C#",
+        "marks": 65
+    },
+    {
+        "id": 112,
+        "name": "Rohit",
+        "course": "Node.Js",
+        "marks": 78
+    },
+    {
+        "id": 113,
+        "name": "Virat",
+        "course": "Python",
+        "marks": 87
+    }
+]
